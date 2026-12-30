@@ -1,3 +1,28 @@
+# AGENTS.md
+
+## Proyecto
+- App Next.js 16 (App Router, `app/`) llamada `open-daycare` (guardería). Estado: solo scaffold de `create-next-app` (`app/page.tsx` es el boilerplate); aún no hay backend, API routes ni tests.
+- `references/pantallas/*.dc.html` son prototipos HTML estáticos por pantalla (índice en `index.dc.html`); `references/screenshots/*.png` son capturas. Son la referencia de diseño y copy: la UI y los textos van en español.
+- `references/pantallas/support.js` es un runtime generado; no lo edites.
+- `README.md` es boilerplate de `create-next-app`; la fuente de verdad son `package.json`, `next.config.ts` y este archivo.
+
+## Comandos
+- Dev: `npm run dev` (http://localhost:3000)
+- Lint: `npm run lint` (un archivo: `npx eslint app/page.tsx`)
+- Typecheck: `npx tsc --noEmit` (no hay script npm)
+- Build: `npm run build`
+- No hay runner de tests configurado.
+
+## Toolchain y quirk
+- Tailwind CSS v4 sin PostCSS ni `tailwind.config`: se integra con el loader `@tailwindcss/turbopack` en `next.config.ts` sobre `*.css`; estilos globales en `app/globals.css` (`@import "tailwindcss"`, tokens en `@theme inline`). No añadas setup de Tailwind v3.
+- `cacheComponents: true` y `partialPrefetching: true` activos en `next.config.ts`: datos dinámicos por defecto, caché explícita con `use cache`/`cacheLife`/`cacheTag`, PPR por defecto y solo runtime Node (no exportes `runtime`, ni edge, ni `experimental.ppr`). Lee `node_modules/next/dist/docs/app/api-reference/config/next-config-js/cacheComponents.md` antes de tocar caché o rutas.
+- Alias de importación `@/*` → raíz del repo.
+- `next-env.d.ts` es generado e ignorado por git.
+- `opencode.json` configura el MCP `playwright` para verificar en navegador; sus artefactos van a `.playwright-mcp/` (ignorado).
+
+## Mantenimiento de este archivo
+- Los bloques `<!-- BEGIN:nextjs-agent-* -->` los escribe/restaura `next dev`; no los borres. Versiona `AGENTS.md` junto con tus cambios.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

@@ -11,12 +11,12 @@ import {
 
 const FREDOKA = "var(--font-fredoka), sans-serif";
 
-export function BrandAvatar() {
+export function BrandAvatar({ size = 38 }: { size?: number }) {
   return (
     <div
       style={{
-        width: 38,
-        height: 38,
+        width: size,
+        height: size,
         borderRadius: "50%",
         background: "#F2937A",
         color: "#fff",

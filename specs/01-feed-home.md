@@ -1,6 +1,6 @@
 # SPEC 01 — Feed como home estático
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** Ninguno
 > **Fecha:** 2026-12-30
 > **Objetivo:** Renderizar el feed de OpenDayCare como home estático, fiel al prototipo `references/pantallas/feed.dc.html`, sin autenticación ni base de datos.

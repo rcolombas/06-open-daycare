@@ -98,7 +98,7 @@ export default function Home() {
               boxShadow: "0 4px 14px -10px rgba(120,90,60,.4)",
             }}
           >
-            <BrandAvatar />
+            <BrandAvatar size={40} />
             <span style={{ flex: 1, color: "#A89A8B", fontSize: 15 }}>
               Compartí un momento…
             </span>

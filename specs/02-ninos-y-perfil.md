@@ -86,20 +86,20 @@ Datos fijos:
 
 ## Criterios de aceptación
 
-- [ ] `npx tsc --noEmit` termina sin errores.
-- [ ] `npm run build` completa y genera `/ninos` y `/ninos/mateo` como contenido estático.
-- [ ] `npx eslint app components` termina sin errores.
-- [ ] A 920×540, `/ninos` se ve equivalente a `references/screenshots/ninos.png`: sidebar 248px, contenedor 880px y grid de 2 columnas con los valores del prototipo.
-- [ ] `/ninos` muestra "GESTIÓN", "Niños", "Agregar niño", el buscador con placeholder "Buscar niño…", "SALA SOLES", "8 niños" y exactamente 8 tarjetas con los nombres, edades y padres vinculados del prototipo.
-- [ ] Los badges `MANÍ`, `VINCULAR` y `LACTOSA` aparecen solo en Mateo, Valentina y Tomás con sus colores del prototipo.
-- [ ] Cada tarjeta de `/ninos` enlaza a `/ninos/mateo`.
-- [ ] La sidebar muestra "Niños" activo (`#FBE3D8` / `#D9583C`, peso 800) en `/ninos` y `/ninos/mateo`, y "Feed" activo en `/`; Feed enlaza a `/` y Niños a `/ninos`.
-- [ ] `/ninos/mateo` muestra "Volver a Niños" (`/ninos`), avatar `M`, "Mateo Fernández", "3 años · Sala Soles", "Editar", "Alergias y notas" con el texto del prototipo, "12 mar 2022", "Soles", "feb 2025", "Resumen del día", "PADRES VINCULADOS", Lucía Fernández con `ACTIVA`, Diego Fernández con `PENDIENTE` y "Vincular otro padre".
-- [ ] `/ninos/mateo` muestra la cabecera en `Fredoka` y el cuerpo en `Nunito` según `getComputedStyle`.
-- [ ] `/ninos/otro` devuelve 404.
-- [ ] Todos los enlaces a pantallas no implementadas tienen `href="#"`.
-- [ ] No existe estado cliente, API route, base de datos ni filtrado del buscador.
-- [ ] No se añaden media queries ni comportamiento responsive.
+- [x] `npx tsc --noEmit` termina sin errores.
+- [x] `npm run build` completa y genera `/ninos` y `/ninos/mateo` como contenido estático.
+- [x] `npx eslint app components` termina sin errores.
+- [x] A 920×540, `/ninos` se ve equivalente a `references/screenshots/ninos.png`: sidebar 248px, contenedor 880px y grid de 2 columnas con los valores del prototipo.
+- [x] `/ninos` muestra "GESTIÓN", "Niños", "Agregar niño", el buscador con placeholder "Buscar niño…", "SALA SOLES", "8 niños" y exactamente 8 tarjetas con los nombres, edades y padres vinculados del prototipo.
+- [x] Los badges `MANÍ`, `VINCULAR` y `LACTOSA` aparecen solo en Mateo, Valentina y Tomás con sus colores del prototipo.
+- [x] Cada tarjeta de `/ninos` enlaza a `/ninos/mateo`.
+- [x] La sidebar muestra "Niños" activo (`#FBE3D8` / `#D9583C`, peso 800) en `/ninos` y `/ninos/mateo`, y "Feed" activo en `/`; Feed enlaza a `/` y Niños a `/ninos`.
+- [x] `/ninos/mateo` muestra "Volver a Niños" (`/ninos`), avatar `M`, "Mateo Fernández", "3 años · Sala Soles", "Editar", "Alergias y notas" con el texto del prototipo, "12 mar 2022", "Soles", "feb 2025", "Resumen del día", "PADRES VINCULADOS", Lucía Fernández con `ACTIVA`, Diego Fernández con `PENDIENTE` y "Vincular otro padre".
+- [x] `/ninos/mateo` muestra la cabecera en `Fredoka` y el cuerpo en `Nunito` según `getComputedStyle`.
+- [x] `/ninos/otro` devuelve 404.
+- [x] Todos los enlaces a pantallas no implementadas tienen `href="#"`.
+- [x] No existe estado cliente, API route, base de datos ni filtrado del buscador.
+- [x] No se añaden media queries ni comportamiento responsive.
 
 ## Decisiones tomadas y descartadas
 

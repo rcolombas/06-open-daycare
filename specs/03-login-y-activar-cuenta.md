@@ -1,6 +1,6 @@
 # SPEC 03 — Login y activación de cuenta estáticos
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** SPEC 01, SPEC 02
 > **Fecha:** 2026-12-31
 > **Objetivo:** Renderizar las pantallas `/login` y `/activar-cuenta` como interfaces estáticas fieles a `references/pantallas/login.dc.html` y `references/pantallas/activar-cuenta.dc.html`, sin selector de rol ni backend.
@@ -49,24 +49,24 @@ No introduce estructuras de datos nuevas ni estado cliente. Valores fijos:
 
 ## Criterios de aceptación
 
-- [ ] `npx tsc --noEmit` termina sin errores.
-- [ ] `npm run build` completa y genera `/login` y `/activar-cuenta` como contenido estático.
-- [ ] `npx eslint app components` termina sin errores.
-- [ ] A 920×540, `/login` reproduce el prototipo `references/pantallas/login.dc.html`: grid `1.05fr 1fr`, panel izquierdo `linear-gradient(155deg,#F6A98E 0%,#F2937A 45%,#EC7E62 100%)`, formulario con ancho máximo 392px.
-- [ ] `/login` muestra "OpenDayCare", "El día de cada niño, compartido con su familia.", "Publicá momentos, gestioná las salas y mantené a las familias cerca, desde un solo lugar." y "🌿 Guardería Sala Soles".
-- [ ] `/login` muestra "Iniciar sesión", "Ingresá para ver el día de hoy.", "EMAIL", "CONTRASEÑA", "¿Olvidaste tu contraseña?", "¿Te invitó la guardería?" y "Activá tu cuenta".
-- [ ] `/login` no contiene "INGRESO COMO", "Personal" ni "Familia".
-- [ ] El email de `/login` tiene valor inicial `caro@opendaycare.com` y la contraseña está vacía con placeholder `••••••••`.
-- [ ] El botón "Iniciar sesión" de `/login` enlaza a `/` y "Activá tu cuenta" enlaza a `/activar-cuenta`.
-- [ ] A 920×540, `/activar-cuenta` reproduce el prototipo `references/pantallas/activar-cuenta.dc.html`: contenedor centrado de 440px, fondo `#FBF4EC` e icono de marca de 58px.
-- [ ] `/activar-cuenta` muestra "Bienvenida a OpenDayCare", "Te invitaron a seguir el día de tu hijo. Creá tu contraseña para activar la cuenta.", "Te invitaron a seguir a", "Mateo · Sala Soles" con inicial `M` y los campos "CÓDIGO DE INVITACIÓN", "EMAIL" y "CREAR CONTRASEÑA".
-- [ ] Los campos de `/activar-cuenta` tienen valores iniciales `7K4P9`, `lucia.fernandez@gmail.com` y `contraseña`, y el campo de contraseña usa borde `#F2A78E`.
-- [ ] El consentimiento de fotos aparece marcado con el texto del prototipo y fondo `#FBF1D6`.
-- [ ] El botón "Activar mi cuenta" tiene `href="#"` y "Iniciar sesión" del pie enlaza a `/login`.
-- [ ] En `/`, `/ninos` y `/ninos/mateo`, el logout de la sidebar apunta a `/login`.
-- [ ] Las cabeceras usan `Fredoka` y el cuerpo `Nunito` según `getComputedStyle`.
-- [ ] Ninguna de las dos páginas tiene directiva `"use client"`, hooks ni estado.
-- [ ] No se añaden media queries ni comportamiento responsive.
+- [x] `npx tsc --noEmit` termina sin errores.
+- [x] `npm run build` completa y genera `/login` y `/activar-cuenta` como contenido estático.
+- [x] `npx eslint app components` termina sin errores.
+- [x] A 920×540, `/login` reproduce el prototipo `references/pantallas/login.dc.html`: grid `1.05fr 1fr`, panel izquierdo `linear-gradient(155deg,#F6A98E 0%,#F2937A 45%,#EC7E62 100%)`, formulario con ancho máximo 392px.
+- [x] `/login` muestra "OpenDayCare", "El día de cada niño, compartido con su familia.", "Publicá momentos, gestioná las salas y mantené a las familias cerca, desde un solo lugar." y "🌿 Guardería Sala Soles".
+- [x] `/login` muestra "Iniciar sesión", "Ingresá para ver el día de hoy.", "EMAIL", "CONTRASEÑA", "¿Olvidaste tu contraseña?", "¿Te invitó la guardería?" y "Activá tu cuenta".
+- [x] `/login` no contiene "INGRESO COMO", "Personal" ni "Familia".
+- [x] El email de `/login` tiene valor inicial `caro@opendaycare.com` y la contraseña está vacía con placeholder `••••••••`.
+- [x] El botón "Iniciar sesión" de `/login` enlaza a `/` y "Activá tu cuenta" enlaza a `/activar-cuenta`.
+- [x] A 920×540, `/activar-cuenta` reproduce el prototipo `references/pantallas/activar-cuenta.dc.html`: contenedor centrado de 440px, fondo `#FBF4EC` e icono de marca de 58px.
+- [x] `/activar-cuenta` muestra "Bienvenida a OpenDayCare", "Te invitaron a seguir el día de tu hijo. Creá tu contraseña para activar la cuenta.", "Te invitaron a seguir a", "Mateo · Sala Soles" con inicial `M` y los campos "CÓDIGO DE INVITACIÓN", "EMAIL" y "CREAR CONTRASEÑA".
+- [x] Los campos de `/activar-cuenta` tienen valores iniciales `7K4P9`, `lucia.fernandez@gmail.com` y `contraseña`, y el campo de contraseña usa borde `#F2A78E`.
+- [x] El consentimiento de fotos aparece marcado con el texto del prototipo y fondo `#FBF1D6`.
+- [x] El botón "Activar mi cuenta" tiene `href="#"` y "Iniciar sesión" del pie enlaza a `/login`.
+- [x] En `/`, `/ninos` y `/ninos/mateo`, el logout de la sidebar apunta a `/login`.
+- [x] Las cabeceras usan `Fredoka` y el cuerpo `Nunito` según `getComputedStyle`.
+- [x] Ninguna de las dos páginas tiene directiva `"use client"`, hooks ni estado.
+- [x] No se añaden media queries ni comportamiento responsive.
 
 ## Decisiones tomadas y descartadas
 

@@ -65,18 +65,18 @@ Datos fijos:
 
 ## Criterios de aceptación
 
-- [ ] `npx tsc --noEmit` termina sin errores.
-- [ ] `npm run build` completa y `/` se genera como contenido estático.
-- [ ] `npx eslint app components` termina sin errores.
-- [ ] A 920×540, `/` se ve equivalente a `references/screenshots/feed.png`: sidebar de 248px, fondo `#F6ECDF`, tarjetas `#FFFDF9`, bordes `#ECE0D0` y sombras del prototipo.
-- [ ] La cabecera usa `Fredoka` y el cuerpo usa `Nunito` según `getComputedStyle`.
-- [ ] La sidebar muestra "OpenDayCare", "Sala Soles", "Nueva publicación", "Feed" activo, "Niños", "Avisos", "Mi cuenta", "Caro Giménez", "Maestra · Soles" y un enlace con `title="Cerrar sesión"`.
-- [ ] El encabezado principal muestra "GUARDERÍA · SALA SOLES", "Buenas, Caro" y "12 niños · martes 17 jun".
-- [ ] El compositor muestra "Compartí un momento…" y el icono de cámara.
-- [ ] Se renderizan exactamente tres posts: LOGRO con 3 y 1, ACTIVIDAD con hueco de foto y 5 y 2, y ANUNCIO con 8 y 0.
-- [ ] Todos los enlaces de la página tienen `href="#"`.
-- [ ] No existe autenticación, base de datos, API route ni estado cliente.
-- [ ] No se añaden media queries ni comportamiento responsive; en escritorio se mantienen las medidas del prototipo.
+- [x] `npx tsc --noEmit` termina sin errores.
+- [x] `npm run build` completa y `/` se genera como contenido estático.
+- [x] `npx eslint app components` termina sin errores.
+- [x] A 920×540, `/` se ve equivalente a `references/screenshots/feed.png`: sidebar de 248px, fondo `#F6ECDF`, tarjetas `#FFFDF9`, bordes `#ECE0D0` y sombras del prototipo.
+- [x] La cabecera usa `Fredoka` y el cuerpo usa `Nunito` según `getComputedStyle`.
+- [x] La sidebar muestra "OpenDayCare", "Sala Soles", "Nueva publicación", "Feed" activo, "Niños", "Avisos", "Mi cuenta", "Caro Giménez", "Maestra · Soles" y un enlace con `title="Cerrar sesión"`.
+- [x] El encabezado principal muestra "GUARDERÍA · SALA SOLES", "Buenas, Caro" y "12 niños · martes 17 jun".
+- [x] El compositor muestra "Compartí un momento…" y el icono de cámara.
+- [x] Se renderizan exactamente tres posts: LOGRO con 3 y 1, ACTIVIDAD con hueco de foto y 5 y 2, y ANUNCIO con 8 y 0.
+- [x] Todos los enlaces de la página tienen `href="#"`.
+- [x] No existe autenticación, base de datos, API route ni estado cliente.
+- [x] No se añaden media queries ni comportamiento responsive; en escritorio se mantienen las medidas del prototipo.
 
 ## Decisiones tomadas y descartadas
 

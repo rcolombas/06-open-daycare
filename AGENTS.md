@@ -13,12 +13,16 @@
 - Build: `npm run build`
 - No hay runner de tests configurado.
 
-## Toolchain y quirk
+## Toolchain y quirk -
 - Tailwind CSS v4 sin PostCSS ni `tailwind.config`: se integra con el loader `@tailwindcss/turbopack` en `next.config.ts` sobre `*.css`; estilos globales en `app/globals.css` (`@import "tailwindcss"`, tokens en `@theme inline`). No añadas setup de Tailwind v3.
 - `cacheComponents: true` y `partialPrefetching: true` activos en `next.config.ts`: datos dinámicos por defecto, caché explícita con `use cache`/`cacheLife`/`cacheTag`, PPR por defecto y solo runtime Node (no exportes `runtime`, ni edge, ni `experimental.ppr`). Lee `node_modules/next/dist/docs/app/api-reference/config/next-config-js/cacheComponents.md` antes de tocar caché o rutas.
 - Alias de importación `@/*` → raíz del repo.
 - `next-env.d.ts` es generado e ignorado por git.
 - `opencode.json` configura el MCP `playwright` para verificar en navegador; sus artefactos van a `.playwright-mcp/` (ignorado).
+
+## Agentes y comandos de OpenCode
+- Agente `spec-verifier` (`.opencode/agents/spec-verifier.md`): verifica una por una las casillas de `## Criterios de aceptación` de un spec de `specs/` con evidencia real (comandos, Context7, Playwright y comparación visual) y solo puede editar archivos dentro de `specs/`.
+- Comando `/verify-spec [spec]`: invoca al agente `spec-verifier` con el spec indicado (número, slug o ruta; p. ej. `/verify-spec 01-feed-home`). Si se omite, lista `specs/` y pregunta cuál verificar. Devuelve un informe en español con tabla de criterios, evidencia y checks marcados o desmarcados.
 
 ## Mantenimiento de este archivo
 - Los bloques `<!-- BEGIN:nextjs-agent-* -->` los escribe/restaura `next dev`; no los borres. Versiona `AGENTS.md` junto con tus cambios.

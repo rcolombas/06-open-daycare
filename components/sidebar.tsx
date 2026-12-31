@@ -1,4 +1,5 @@
-import type { CSSProperties } from "react";
+import type { ComponentType, CSSProperties } from "react";
+import Link from "next/link";
 import {
   BellIcon,
   HomeIcon,
@@ -46,14 +47,25 @@ const navItem = (active: boolean): CSSProperties => ({
   fontSize: 14.5,
 });
 
-const NAV_ITEMS = [
-  { label: "Feed", icon: HomeIcon, active: true },
-  { label: "Niños", icon: KidsIcon, active: false },
-  { label: "Avisos", icon: BellIcon, active: false },
-  { label: "Mi cuenta", icon: UserIcon, active: false },
+export type SidebarSection = "feed" | "kids";
+
+const NAV_ITEMS: {
+  key: SidebarSection | null;
+  label: string;
+  icon: ComponentType;
+  href: "/" | "/ninos" | "#";
+}[] = [
+  { key: "feed", label: "Feed", icon: HomeIcon, href: "/" },
+  { key: "kids", label: "Niños", icon: KidsIcon, href: "/ninos" },
+  { key: null, label: "Avisos", icon: BellIcon, href: "#" },
+  { key: null, label: "Mi cuenta", icon: UserIcon, href: "#" },
 ];
 
-export default function Sidebar() {
+export default function Sidebar({
+  active = "feed",
+}: {
+  active?: SidebarSection;
+}) {
   return (
     <aside
       style={{
@@ -133,12 +145,24 @@ export default function Sidebar() {
       </a>
 
       <nav style={{ display: "flex", flexDirection: "column", gap: 4, flex: 1 }}>
-        {NAV_ITEMS.map(({ label, icon: Icon, active }) => (
-          <a key={label} href="#" style={navItem(active)}>
-            <Icon />
-            {label}
-          </a>
-        ))}
+        {NAV_ITEMS.map(({ key, label, icon: Icon, href }) => {
+          const isActive = active === key;
+          const content = (
+            <>
+              <Icon />
+              {label}
+            </>
+          );
+          return href === "#" ? (
+            <a key={label} href={href} style={navItem(isActive)}>
+              {content}
+            </a>
+          ) : (
+            <Link key={label} href={href} style={navItem(isActive)}>
+              {content}
+            </Link>
+          );
+        })}
       </nav>
 
       <div

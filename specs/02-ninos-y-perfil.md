@@ -1,6 +1,6 @@
 # SPEC 02 — Niños y perfil del niño estáticos
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** SPEC 01
 > **Fecha:** 2026-12-31
 > **Objetivo:** Renderizar las pantallas `/ninos` y `/ninos/[id]` como interfaces estáticas fieles a `references/pantallas/ninos.dc.html` y `references/pantallas/perfil-nino.dc.html`, sin backend ni estado cliente.

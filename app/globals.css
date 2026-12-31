@@ -27,6 +27,18 @@ a {
   color: inherit;
 }
 
+input {
+  font-family: inherit;
+}
+
+input:focus {
+  outline: none;
+}
+
+::placeholder {
+  color: #B6A99B;
+}
+
 ::-webkit-scrollbar {
   width: 10px;
 }

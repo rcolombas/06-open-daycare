@@ -189,8 +189,8 @@ export default function Sidebar({
               Maestra · Soles
             </div>
           </div>
-          <a
-            href="#"
+          <Link
+            href="/login"
             title="Cerrar sesión"
             style={{
               flex: "none",
@@ -205,7 +205,7 @@ export default function Sidebar({
             }}
           >
             <LogoutIcon />
-          </a>
+          </Link>
         </div>
       </div>
     </aside>
